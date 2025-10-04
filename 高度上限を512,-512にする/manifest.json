@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "高度上限を512,-512にする",
+        "description": "",
+        "uuid": "c43f1f33-b9eb-4368-bf39-c1c656dbc2b1",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 90]
+    },
+    "modules": [
+        {
+            "description": "Behavior",
+            "version": [1, 0, 0],
+            "uuid": "97fad923-eec1-478d-9b6f-40a2d6ce41ed",
+            "type": "data"
+        }
+    ]
+}

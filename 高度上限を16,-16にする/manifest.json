@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "高度上限を16,-16にする",
+        "description": "",
+        "uuid": "73bfe5ec-f9aa-4c76-b208-0933d4d3735e",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 90]
+    },
+    "modules": [
+        {
+            "description": "Behavior",
+            "version": [1, 0, 0],
+            "uuid": "56a28685-83a9-428d-bf82-5ca406e67f14",
+            "type": "data"
+        }
+    ]
+}
